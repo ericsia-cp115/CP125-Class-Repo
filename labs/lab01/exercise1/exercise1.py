@@ -5,12 +5,11 @@ def is_budget_sufficient(one_way_km, budget):
     fuel = total_distance/10
     cost = fuel*2
 
-
     if budget >= cost:
-        return print ("True")
+        return True
 
     else:
-        return print ("False")
+        return False
 
-is_budget_sufficient(100,40)
-is_budget_sufficient(100,39)
+print(is_budget_sufficient(100,40))
+print(is_budget_sufficient(100,39))
